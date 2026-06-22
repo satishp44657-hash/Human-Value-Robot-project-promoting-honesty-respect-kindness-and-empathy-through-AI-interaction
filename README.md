@@ -1,0 +1,2 @@
+# Human-Value-Robot-project-promoting-honesty-respect-kindness-and-empathy-through-AI-interaction
+human value robot is an innovative project designed to promote and communicate essential human value through interactive technology.The main objective of this project is to create a robot that can engage with users in meaningful conversationswhile encouraging values such as honesty, respect, kindness, responsibility, 
